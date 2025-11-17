@@ -1,12 +1,11 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using DelegateTask.Models;
 
-namespace DelegateTask.Services.Interfaces
+namespace DelegateTask.Services.Interfaces;
+
+public interface IBaseService<T>
 {
-    internal interface IBaseService
-    {
-    }
+    List<T> GetAll();
+    T GetById(int id);
+    void Delete(int id);
+    List<T> Search(string value);
 }

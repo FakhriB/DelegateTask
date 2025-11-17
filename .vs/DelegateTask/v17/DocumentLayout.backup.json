@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\Users\\FakhriB\\source\\repos\\DelegateTask\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A5F3E96D-1181-4E10-B993-97DA441D0825}|DelegateTask\\DelegateTask.csproj|c:\\users\\fakhrib\\source\\repos\\delegatetask\\delegatetask\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5F3E96D-1181-4E10-B993-97DA441D0825}|DelegateTask\\DelegateTask.csproj|solutionrelative:delegatetask\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5F3E96D-1181-4E10-B993-97DA441D0825}|DelegateTask\\DelegateTask.csproj|c:\\users\\fakhrib\\source\\repos\\delegatetask\\delegatetask\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5F3E96D-1181-4E10-B993-97DA441D0825}|DelegateTask\\DelegateTask.csproj|solutionrelative:delegatetask\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A5F3E96D-1181-4E10-B993-97DA441D0825}|DelegateTask\\DelegateTask.csproj|c:\\users\\fakhrib\\source\\repos\\delegatetask\\delegatetask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A5F3E96D-1181-4E10-B993-97DA441D0825}|DelegateTask\\DelegateTask.csproj|solutionrelative:delegatetask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -27,12 +35,38 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\FakhriB\\source\\repos\\DelegateTask\\DelegateTask\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "DelegateTask\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\FakhriB\\source\\repos\\DelegateTask\\DelegateTask\\Services\\CategoryService.cs",
+              "RelativeToolTip": "DelegateTask\\Services\\CategoryService.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T07:30:29.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\FakhriB\\source\\repos\\DelegateTask\\DelegateTask\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "DelegateTask\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\FakhriB\\source\\repos\\DelegateTask\\DelegateTask\\Services\\ProductService.cs",
+              "RelativeToolTip": "DelegateTask\\Services\\ProductService.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAuwAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T06:16:18.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\FakhriB\\source\\repos\\DelegateTask\\DelegateTask\\Program.cs",
               "RelativeDocumentMoniker": "DelegateTask\\Program.cs",
               "ToolTip": "C:\\Users\\FakhriB\\source\\repos\\DelegateTask\\DelegateTask\\Program.cs",
               "RelativeToolTip": "DelegateTask\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-16T09:56:41.715Z",
               "EditorCaption": ""
